@@ -1,0 +1,11 @@
+#define IDR_MAINFRAME 101
+#define IDR_KINECT20_DLL 201
+#define IDR_KINECT_V1_RUNTIME_SETUP 202
+#define IDR_KINECT_V2_RUNTIME_SETUP 203
+#define IDR_KINECT_V2_LANGUAGE_PACK 204
+
+IDR_MAINFRAME ICON "resources/AppIcon.ico"
+IDR_KINECT20_DLL RCDATA "resources/bin/Kinect20.dll"
+IDR_KINECT_V1_RUNTIME_SETUP RCDATA "resources/bin/Kinect/v1.8/Redist/KinectRuntime-v1.8-Setup.exe"
+IDR_KINECT_V2_RUNTIME_SETUP RCDATA "resources/bin/Kinect/v2.0_1409/Redist/KinectRuntime-v2.0_1409-Setup.exe"
+IDR_KINECT_V2_LANGUAGE_PACK RCDATA "resources/bin/Kinect/v2.0_1409/Redist/MSKinectLangPack_enUS.msi"

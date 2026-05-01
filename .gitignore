@@ -1,0 +1,43 @@
+# CMake and local build output
+.DS_Store
+build/
+build-*/
+build_*/
+build*/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+Testing/
+
+# Packaged artifacts
+dist/
+*.app
+*.dmg
+*.pkg
+*.zip
+
+# Python caches used by repo helper scripts
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Local logs, scratch output, and module caches
+*.log
+*.tmp
+*.swp
+*.swo
+*.orig
+AGENTS.md
+session*.md
+session-*.md
+module-cache/
+packaging-home/
+test-home/
+.audio-test/
+.build-cache/
+
+# Local dependency checkouts and SDK drops used during development
+OpenNI*/
+resources/bin/
